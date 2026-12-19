@@ -1,6 +1,6 @@
 module github.com/jjuanrivvera/garminctl
 
-go 1.26.11
+go 1.26.12
 
 require (
 	github.com/llehouerou/go-garmin v0.0.0-20260217041215-cbf5895e08bf
